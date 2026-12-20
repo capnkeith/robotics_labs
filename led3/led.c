@@ -10,14 +10,14 @@
 //
 //   +------------+
 //   |atmega328p  |
-//   |            +- B0 ---|>---/\/\/\-GND
-//   |            +- B1 ---|>---/\/\/\-GND
-//   |            +- B2 ---|>---/\/\/\-GND
-//   |            +- B3 ---|>---/\/\/\-GND
+//   |            +- B0 ---<|---/\/\/\-GND
+//   |            +- B1 ---<|---/\/\/\-GND
+//   |            +- B2 ---<|---/\/\/\-GND
+//   |            +- B3 ---<|---/\/\/\-GND
 //   |            |
 //   +------------+
 //
-// A different LED "-|>-" above, will light with each step. looking like movement.
+// A different LED "-<|-" above, will light with each step. looking like movement.
 // later on we will use this same techneque to actuall move motors and drive stuff
 // fun stuff....
 //******************************************************************************
